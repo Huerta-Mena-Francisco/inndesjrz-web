@@ -432,3 +432,67 @@ body {
   .btn { width: 100%; max-width: 320px; text-align: center; }
   .whatsapp-float { width: 52px; height: 52px; font-size: 1.5rem; bottom: 18px; right: 18px; }
 }
+
+/* ===== SECCIÓN DE CLIENTES CON LOGOS ===== */
+.clientes-grid-logos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 22px;
+  margin-top: 44px;
+}
+
+.cliente-card {
+  background: var(--card);
+  border: 1px solid var(--borde);
+  border-radius: 14px;
+  padding: 24px 18px;
+  text-align: center;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cliente-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--cian);
+  box-shadow: 0 16px 40px rgba(34, 211, 238, 0.14);
+}
+
+.cliente-logo {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 14px;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.cliente-logo img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.cliente-card h4 {
+  color: var(--blanco);
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.cliente-card p {
+  color: var(--texto-suave);
+  font-size: 0.82rem;
+  margin: 0;
+}
+
+/* Ajuste para que la sección de clientes no choque con la anterior */
+.nota-clientes {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 0.92rem;
+  color: var(--texto-suave);
+  font-style: italic;
+}
